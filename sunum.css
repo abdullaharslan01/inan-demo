@@ -57,3 +57,5 @@ svg text{font:600 14px "Rethink Sans",sans-serif;fill:var(--plum)}.ln{fill:none;
 .canli{padding:0!important;display:block;align-content:start;background:var(--plum);overflow:clip}.canli iframe{display:block;border:0;width:100%;height:calc(100dvh - 58px);background:#fff}
 body.c #bulbi{display:none}body.c nav{bottom:5px}body.c #note{bottom:66px}
 .dm{color:#fff;font-size:16px;font-weight:600;line-height:58px;padding-left:22px}
+.cover{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;align-content:center}.cover>.iki{padding:0 clamp(20px,4vw,64px) 0 0;display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,22px)}.iki figure{margin:0;display:grid;gap:12px}.cover .iki img{height:auto;aspect-ratio:3/4;border-radius:18px;object-position:50% 50%}.iki figcaption{font-weight:650;line-height:1.35}
+@media(max-width:860px){.cover{grid-template-columns:minmax(0,1fr);align-content:start}.cover>.iki{order:-1;padding:72px 20px 0}.iki figcaption{font-size:14px}}
