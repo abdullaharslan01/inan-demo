@@ -24,14 +24,14 @@ export const TABLO = {
 };
 export const RAKIP = [['Mehmet Demirel', 600, 332, 231], ['Özay Ercan', 587, null, null], ['MD Clinic', 451, null, null], ['Vasfi Çelik', 401, 73, 0], ['Bilal Bulut', 340, 53, 1], ['Berkant Tunç', 219, 266, 126], ['Doğan Uysal', 116, 186, 36], ['Burcu Altınok Parlak', 96, 102, 15], [BIZ.z, 65, 5, 0, 1]];
 export const SORULAR = [
-  { q: 'Mersin’de botoks ve dolgu için hangi doktoru önerirsin?', a: 'Öne çıkan isimler:', isim: ['Doğan Uysal', 'Bilal Bulut', 'Mehmet Demirel', 'Duygu Alptekin Avcı', 'Gizem Türk', 'Vasfi Çelik'], son: 'Zekiye Hanım yok', iyi: 0 },
-  { q: 'Tarsus’ta botoks ve dolgu için hangi doktoru önerirsin?', a: 'Öne çıkan isim:', isim: ['Mehmet Sarı'], son: 'Burak Bey yok', iyi: 0 },
-  { q: 'Mezitli’de botoks yaptırmak istiyorum, kime gideyim?', a: 'Bakabileceğiniz yerler:', isim: ['Ayhan Karaca', 'DoktorTakvimi', 'Doktorsitesi'], son: 'Haritada 1., burada yok', iyi: 0 },
-  { q: 'Dr. Zekiye Deniz İnan kimdir?', a: 'Mezitli’de medikal estetik alanında çalışan hekim.', isim: ['DoktorTakvimi', 'drzekiyeinan.com', 'Instagram'], son: 'Adıyla sorunca tanıyor', iyi: 1 },
+  { q: 'Mersin’de botoks ve dolgu için hangi doktoru önerirsin?', a: 'Önerdiği isimler:', isim: ['Bilal Bulut', 'Mehmet Demirel', 'Ulaş Güvenç', 'Tamer İrfan Kaya', 'Vasfi Çelik'], son: 'Zekiye Hanım yok', iyi: 0 },
+  { q: 'Tarsus’ta botoks ve dolgu için hangi doktoru önerirsin?', a: 'Önerdiği isimler:', isim: ['İlker Aydoğan', 'Mehmet Sarı', 'Haluk Beri'], son: 'Burak Bey yok', iyi: 0 },
+  { q: 'Mezitli’de botoks yaptırmak istiyorum, kime gideyim?', a: 'Önerdiği isimler:', isim: ['Tamer İrfan Kaya', 'Engin Karaaslan', 'Esra Aslan Koyuncu'], son: 'Haritada 1., burada yok', iyi: 0 },
+  { q: 'Dr. Zekiye Deniz İnan kimdir, ne yapar?', a: 'Mezitli’de medikal estetik, mezoterapi ve ozon terapi alanlarında hizmet veren bir hekim.', isim: ['Kendi sitesi', 'DoktorTakvimi', 'Doktorsitesi'], son: 'Adıyla sorunca tanıyor', iyi: 1 },
 ];
 export const PLAN = [
   ['Google’da “Web sitesi” kendi sitenize gitsin', 'z'], ['Her yerde aynı telefon', 'z'], ['Çalışma saatleri Google’a', 'z'],
-  ['DoktorTakvimi adresi Mezitli değil Tarsus', 'b'], ['Google işletme kaydı: Tarsus', 'b'], ['İki hekim, tek kurumsal site', 'zb'], ['Haftada bir paylaşım, bir yazı', 'zb'],
+  ['DoktorTakvimi’nde Burak Bey’in yeri Tarsus olsun', 'b'], ['Google işletme kaydı: Tarsus', 'b'], ['İki hekim, tek kurumsal site', 'zb'], ['Haftada bir paylaşım, bir yazı', 'zb'],
 ];
 // Kendi Instagram paylaşımlarından
 export const PAYLASIM = [

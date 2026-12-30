@@ -29,7 +29,7 @@ export function performans(root) {
 }
 
 export function yapay(root) {
-  root.innerHTML = `<div class="soh"><div class="cip" id="cip">${['Mersin', 'Tarsus', 'Mezitli', 'Adıyla'].map((t, i) => `<button data-i="${i}">${t}</button>`).join('')}</div><div class="kart akis" id="ak" aria-live="polite"></div><p class="kay">Google AI Modu, 30.12.2026. Cevaplar değişebilir.</p></div>`; let tur = 0;
+  root.innerHTML = `<div class="soh"><div class="cip" id="cip">${['Mersin', 'Tarsus', 'Mezitli', 'Adıyla'].map((t, i) => `<button data-i="${i}">${t}</button>`).join('')}</div><div class="kart akis" id="ak" aria-live="polite"></div><p class="kay">ChatGPT, 30.12.2026, her soru bir kez soruldu. Cevaplar değişebilir.</p></div>`; let tur = 0;
   async function sor(i) { const my = ++tur, s = SORULAR[i], ak = $('#ak'); $$('#cip button').forEach((b, k) => b.setAttribute('aria-pressed', k === i)); ak.innerHTML = '<p class="soru"></p>'; await yaz($('.soru', ak), s.q, 24); if (my !== tur || !ak.isConnected) return; ak.insertAdjacentHTML('beforeend', '<div class="dus"><i></i><i></i><i></i></div>'); await wait(900); if (my !== tur || !ak.isConnected) return; $('.dus', ak).remove(); ak.insertAdjacentHTML('beforeend', '<p class="cev"></p>'); await yaz($('.cev', ak), s.a, 18); if (my !== tur || !ak.isConnected) return; ak.insertAdjacentHTML('beforeend', `<ul class="isim">${s.isim.map((n, k) => `<li style="--n:${k}">${n}</li>`).join('')}</ul><div class="huk ${s.iyi ? 'iyi' : ''}" style="--n:${s.isim.length + 2}">${s.son}</div>`); }
   $('#cip').onclick = e => { const b = e.target.closest('button'); if (b) sor(+b.dataset.i); }; sor(0);
 }
