@@ -9,7 +9,7 @@ $('riv').tBodies[0].innerHTML=[['Ayşegül Güney',378,190,0,0,0],['Mehmet Demir
 $('trend').innerHTML=[0,50,100].map(v=>`<line x1="40" x2="612" y1="${Y(v)}" y2="${Y(v)}" stroke="#ecd3da"/><text x="4" y="${Y(v)+5}">${v}</text>`).join('')+['2022','2023','2024','2025','2026'].map((y,i)=>`<text x="${X(1+i*4)}" y="412">${y}</text>`).join('')+[['Botoks',0,'#5e2ca5',0],['Burun estetiği',3,'#d8432b',18],['Dudak dolgusu',1,'#a98aa3',0],['Mezoterapi',2,'#0b7a75',-18]].map(([t,k,c,o])=>`<path class="ln" pathLength="1" stroke="${c}" d="M${d.map((r,i)=>X(i)+' '+Y(r[k])).join('L')}"/><text x="620" y="${Y(d.at(-1)[k])+5+o}" style="fill:${c}">${t}</text>`).join('')}
 
 /* Tek akış: uygulama slaydında oklar önce uygulamanın ekranlarını gezer, uçta sunuma döner */
-const yukle=()=>{if(!uyg.src)uyg.src='uygulama.html?sunum#site'};
+const yukle=()=>{if(!uyg.src)uyg.src='uygulama.html?sunum&v=7#site'};
 const go=i=>deck.scrollTo({left:Math.max(0,Math.min(S.length-1,i))*deck.clientWidth,behavior:'smooth'});
 const adim=d=>{const w=uyg.contentWindow;if(cur===U&&w.adim)w.adim(d);else go(cur+d)};
 window.sunum={cik:d=>{window.focus();go(U+d)},not:()=>nt(),tam:()=>tam()};
