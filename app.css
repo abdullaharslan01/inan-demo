@@ -50,3 +50,4 @@ button,input,textarea,select{font:inherit;color:inherit}button{background:none;b
 @media(min-width:761px) and (max-width:1000px){.wps{grid-template-columns:minmax(300px,1fr) minmax(0,1fr);gap:18px}.gun2{padding:14px}.gun2 .ran{gap:8px;padding:10px}.gun2 .ran>b{min-width:54px}.iki{grid-template-columns:1fr}}
 @media(min-width:761px) and (max-width:1000px) and (orientation:portrait){.harita{grid-template-columns:minmax(0,1fr);justify-items:center;gap:16px}.sahne{width:min(100%,calc((100dvh - 440px)*.75))}.yan{width:100%;gap:11px}}
 @media(min-width:1700px) and (min-height:900px){.ara,.rak,.pla,.bug,.has,.soh{zoom:1.22}#ekran>.soh{min-height:0}}
+.demo .canli,.demo #mik{display:none}.demo #soz{padding-left:18px}
